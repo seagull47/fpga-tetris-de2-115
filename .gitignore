@@ -1,0 +1,36 @@
+# Quartus working data and generated programming files
+db/
+incremental_db/
+qdb/
+output_files/
+simulation/
+.qsys_edit/
+*.qws
+*.qdf
+*.sof
+*.pof
+*.jic
+*.rbf
+*.smsg
+*.rpt
+*.summary
+*.pin
+
+# Simulation and Python
+/sim/out/
+*.log
+*.vvp
+*.vcd
+*.fst
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local configuration and editor files
+.env
+.env.*
+*.local
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
